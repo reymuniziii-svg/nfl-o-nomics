@@ -1,13 +1,13 @@
 {
-  "asof_date": "2026-11-23",
-  "asof_week": 11,
+  "asof_date": "2026-11-30",
+  "asof_week": 12,
   "checks": {
-    "adj_max_shift_def": 0.049333,
-    "adj_max_shift_margin": 0.070486,
-    "adj_max_shift_off": 0.024555,
-    "adj_min_corr": 0.96679,
+    "adj_max_shift_def": 0.043839,
+    "adj_max_shift_margin": 0.053802,
+    "adj_max_shift_off": 0.026145,
+    "adj_min_corr": 0.974289,
     "byes_taken": 26,
-    "league_off_epa_per_play": 0.011836,
+    "league_off_epa_per_play": 0.009651,
     "perf_state": "value",
     "schedule_graph_connected": true
   },
@@ -38,15 +38,15 @@
       "source_data": [
         {
           "asset": "pbp",
-          "rows": 28467,
+          "rows": 31236,
           "source": "nflverse play_by_play_2026.parquet",
-          "window": "2026 REG weeks 1-11"
+          "window": "2026 REG weeks 1-12"
         },
         {
           "asset": "games",
           "rows": 272,
-          "source": "nfldata data/games.csv @ 2f5751992caf191acd3eb54981f5e0b596cd8a11",
-          "window": "2026 REG schedule; scores through week 11"
+          "source": "nfldata data/games.csv @ 03cc8177182e659290261bf1e84fa4e6ecd44fbb",
+          "window": "2026 REG schedule; scores through week 12"
         }
       ]
     },
@@ -73,21 +73,21 @@
       ],
       "contract": "SPEC §7.14 — 1 row: as-of week, pins, whole-season states",
       "file": "data/marts/live/live_status.csv",
-      "md5": "b8458d431d2f192c817f6ec20b9aff89",
+      "md5": "e000a53f693a5399d0656554f9060b7c",
       "n_columns": 18,
       "rows": 1,
       "source_data": [
         {
           "asset": "pbp",
-          "rows": 28467,
+          "rows": 31236,
           "source": "nflverse play_by_play_2026.parquet",
-          "window": "2026 REG weeks 1-11"
+          "window": "2026 REG weeks 1-12"
         },
         {
           "asset": "games",
           "rows": 272,
-          "source": "nfldata data/games.csv @ 2f5751992caf191acd3eb54981f5e0b596cd8a11",
-          "window": "2026 REG schedule; scores through week 11"
+          "source": "nfldata data/games.csv @ 03cc8177182e659290261bf1e84fa4e6ecd44fbb",
+          "window": "2026 REG schedule; scores through week 12"
         }
       ]
     },
@@ -125,21 +125,21 @@
       ],
       "contract": "SPEC §7.14 — 32 rows (0 before week 4), grain (season, team); results, raw + adjusted EPA, P_live, Team Rating live",
       "file": "data/marts/live/live_team_perf.csv",
-      "md5": "6d3ea5d0e5406c633e09a6702fbd1ab6",
+      "md5": "192c150cf6539570d211b79d3d3a611b",
       "n_columns": 29,
       "rows": 32,
       "source_data": [
         {
           "asset": "pbp",
-          "rows": 28467,
+          "rows": 31236,
           "source": "nflverse play_by_play_2026.parquet",
-          "window": "2026 REG weeks 1-11"
+          "window": "2026 REG weeks 1-12"
         },
         {
           "asset": "games",
           "rows": 272,
-          "source": "nfldata data/games.csv @ 2f5751992caf191acd3eb54981f5e0b596cd8a11",
-          "window": "2026 REG schedule; scores through week 11"
+          "source": "nfldata data/games.csv @ 03cc8177182e659290261bf1e84fa4e6ecd44fbb",
+          "window": "2026 REG schedule; scores through week 12"
         }
       ]
     }
@@ -149,11 +149,11 @@
   },
   "note": "No wall-clock timestamps: every byte here is a function of etl/live/live_pins.toml. These marts never join the frozen 1999-2025 marts in data/marts/.",
   "pins": {
-    "games_commit_sha": "2f5751992caf191acd3eb54981f5e0b596cd8a11",
-    "games_slice_sha256": "4cd92b0488e7dffd5ed704e884304976f9df41ae5a509f64ac33e7a34aa8c70d",
-    "pbp_asset_updated_at": "2026-11-26T22:07:38Z",
-    "pbp_sha256": "80be4d265972b616c74d8171c62b5d31aa3aedc553b6451aeac6bba3962f675c",
-    "pbp_slice_sha256": "7848307b9c9da3c7d78a99016f10bd637ce7d3ed787f730073998eb0423a7ce1"
+    "games_commit_sha": "03cc8177182e659290261bf1e84fa4e6ecd44fbb",
+    "games_slice_sha256": "8f2216aa2e334a1cfdadda61e898ab1a4f9bc4a79324c25300144f81041366d0",
+    "pbp_asset_updated_at": "2026-12-02T10:02:16Z",
+    "pbp_sha256": "5421e13e5396cceea5cb28b196f4e34d17bfdab53382460f627fc7fd551f6b27",
+    "pbp_slice_sha256": "927dfd6deee039ef43fbf122f63f4df37394870ca78183784cccc133040109e5"
   },
   "product": "YIELD/YARD",
   "runtime_config": {
