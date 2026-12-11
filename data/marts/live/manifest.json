@@ -45,7 +45,7 @@
         {
           "asset": "games",
           "rows": 272,
-          "source": "nfldata data/games.csv @ 9b1b2732c4ed877c0c9af5dde5169d968ef0c69e",
+          "source": "nfldata data/games.csv @ 9c7374ade532f27503a934ad919f9ae3f915a87a",
           "window": "2026 REG schedule; scores through week 13"
         }
       ]
@@ -73,7 +73,7 @@
       ],
       "contract": "SPEC §7.14 — 1 row: as-of week, pins, whole-season states",
       "file": "data/marts/live/live_status.csv",
-      "md5": "a091a79e1b5e8292ee69665f0c263db2",
+      "md5": "cf47300bd4422fddaded9082c5840a5a",
       "n_columns": 18,
       "rows": 1,
       "source_data": [
@@ -86,7 +86,7 @@
         {
           "asset": "games",
           "rows": 272,
-          "source": "nfldata data/games.csv @ 9b1b2732c4ed877c0c9af5dde5169d968ef0c69e",
+          "source": "nfldata data/games.csv @ 9c7374ade532f27503a934ad919f9ae3f915a87a",
           "window": "2026 REG schedule; scores through week 13"
         }
       ]
@@ -138,7 +138,7 @@
         {
           "asset": "games",
           "rows": 272,
-          "source": "nfldata data/games.csv @ 9b1b2732c4ed877c0c9af5dde5169d968ef0c69e",
+          "source": "nfldata data/games.csv @ 9c7374ade532f27503a934ad919f9ae3f915a87a",
           "window": "2026 REG schedule; scores through week 13"
         }
       ]
@@ -149,11 +149,11 @@
   },
   "note": "No wall-clock timestamps: every byte here is a function of etl/live/live_pins.toml. These marts never join the frozen 1999-2025 marts in data/marts/.",
   "pins": {
-    "games_commit_sha": "9b1b2732c4ed877c0c9af5dde5169d968ef0c69e",
+    "games_commit_sha": "9c7374ade532f27503a934ad919f9ae3f915a87a",
     "games_slice_sha256": "661a03e1644a4a925e2b2c730fc5f7f4777e96f403f0339fe44d199baa447c80",
-    "pbp_asset_updated_at": "2026-12-08T21:18:21Z",
-    "pbp_sha256": "23b879079d9113e02759e5fbaf62efc4de023c2a2d8634b9930fbfbe9c1971bd",
-    "pbp_slice_sha256": "9e2643b9753cfd35d5719a5e410c6e78ba7c17d5e7687f1ead657b48df89ca9c"
+    "pbp_asset_updated_at": "2026-12-11T05:31:13Z",
+    "pbp_sha256": "7a7cd9e96e26dcd3e82a4861d53cee3693b716b12501e54a4828f894c3ece605",
+    "pbp_slice_sha256": "52f45a9322814eb8aef8ae3e9ec0449bd57a0d7ffdf915d2e2365373d6cd5909"
   },
   "product": "YIELD/YARD",
   "runtime_config": {
