@@ -1,2 +1,2 @@
 season,asof_week,asof_date,weeks_in_season,games_scheduled_per_team,league_games_played,pbp_sha256,pbp_asset_updated_at,games_commit_sha,money_asof_date,contracts_sha256,dm_asof_date,dm_asof_stage,dm_basis,perf_state,perf_blank_reason,capplus_state,capplus_blank_reason
-2026,13,2026-12-07,18,17,193,7a7cd9e96e26dcd3e82a4861d53cee3693b716b12501e54a4828f894c3ece605,2026-12-11T05:31:13Z,9c7374ade532f27503a934ad919f9ae3f915a87a,,,,,none,value,,blank,Live Cap+ publishes from week 9 with a dated 2026 dead-money table.
+2026,14,2026-12-14,18,17,208,4db752372354ecec936b32361c8850706dcaea69cfc552058ea731b6a7696798,2026-12-15T10:01:31Z,dfe1bfe6ab422b5dc70276670216886747cf6457,,,,,none,value,,blank,Live Cap+ publishes from week 9 with a dated 2026 dead-money table.

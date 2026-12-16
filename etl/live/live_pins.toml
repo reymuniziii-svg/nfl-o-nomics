@@ -7,29 +7,29 @@
 
 [live]
 season = 2026
-asof_week = 13
-asof_date = "2026-12-07"
+asof_week = 14
+asof_date = "2026-12-14"
 cancelled_games = []
 
 [pbp]
 release_tag = "pbp"
 asset = "play_by_play_2026.parquet"
 url = "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.parquet"
-size = 15435193
-updated_at = "2026-12-11T05:31:13Z"
-github_digest = "sha256:7a7cd9e96e26dcd3e82a4861d53cee3693b716b12501e54a4828f894c3ece605"
-sha256 = "7a7cd9e96e26dcd3e82a4861d53cee3693b716b12501e54a4828f894c3ece605"
+size = 16534673
+updated_at = "2026-12-15T10:01:31Z"
+github_digest = "sha256:4db752372354ecec936b32361c8850706dcaea69cfc552058ea731b6a7696798"
+sha256 = "4db752372354ecec936b32361c8850706dcaea69cfc552058ea731b6a7696798"
 projected_columns = "season, season_type, week, game_id, play_id, posteam, defteam, play_type, epa, home_team, away_team, home_score, away_score"
-slice_sha256 = "52f45a9322814eb8aef8ae3e9ec0449bd57a0d7ffdf915d2e2365373d6cd5909"
-slice_rows = 33605
+slice_sha256 = "c717622cfa97b84e5bf0ccd00bbcbb767d6f6b9ed55ce6582fdaf36400cd5615"
+slice_rows = 36228
 
 [games]
 repo = "nflverse/nfldata"
 path = "data/games.csv"
-commit_sha = "9c7374ade532f27503a934ad919f9ae3f915a87a"
-commit_date = "2026-12-11T07:15:19Z"
-url = "https://raw.githubusercontent.com/nflverse/nfldata/9c7374ade532f27503a934ad919f9ae3f915a87a/data/games.csv"
-sha256 = "283be4bee4424a533ea54665676763187351c3c972586f61a195573a042f0ca3"
+commit_sha = "dfe1bfe6ab422b5dc70276670216886747cf6457"
+commit_date = "2026-12-16T07:05:19Z"
+url = "https://raw.githubusercontent.com/nflverse/nfldata/dfe1bfe6ab422b5dc70276670216886747cf6457/data/games.csv"
+sha256 = "0878409323f4243705f4f7df29710e26779abd46ac9eae7c9f14082c2b1212d4"
 projected_columns = "game_id, season, game_type, week, gameday, home_team, away_team, home_score, away_score"
-slice_sha256 = "661a03e1644a4a925e2b2c730fc5f7f4777e96f403f0339fe44d199baa447c80"
+slice_sha256 = "90808ba15fe000b0e879d3042f0dbfae3a89a2e6af7d8f40c2dfa4bf4868d4a6"
 slice_rows = 272
